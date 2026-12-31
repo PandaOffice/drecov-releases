@@ -6,7 +6,7 @@ PandaOffice takes binary integrity, data safety, and user privacy seriously. Bec
 
 Only download Drecov installers from verified PandaOffice domains or this official GitHub organization:
 
-- **Official Website:** `https://www.pandaoffice.com/`
+- **Official Websites:** `https://www.pandaoffice.com/` and `https://drecov.pandaoffice.com/`
 - **Official GitHub Releases:** `https://github.com/PandaOffice/drecov-releases/releases`
 
 Do **not** run cracked builds, third-party repacks, or unofficial mirrors, which frequently bundle adware or tamper with disk-access routines.
