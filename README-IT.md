@@ -86,31 +86,61 @@
 
 <h2 id="workflow" dir="auto">Come funziona</h2>
 
-1. **Seleziona una posizione** — Avvia Drecov e seleziona l’unità o il dispositivo di archiviazione in cui i file sono andati persi.
-2. **Scansiona e vedi l’anteprima** — Scansiona la posizione scelta, filtra i risultati e visualizza l’anteprima dei file supportati quando disponibile.
-3. **Salva su un’altra unità** — Seleziona i file da ripristinare e salvali su **un dispositivo di archiviazione differente**.
-
 *Drecov include l’interfaccia in italiano nell’applicazione; le schermate seguenti mostrano separatamente l’interfaccia reale per Windows e macOS (visualizzata in inglese a scopo illustrativo).*
 
-### 🖥️ Interfaccia Windows (`v2.1.5.0`)
+<details open>
+<summary><b>🖥️ Interfaccia Windows (v2.1.5.0)</b></summary>
+<br>
 
-| 1. Seleziona unità | 2. Scansiona dispositivo | 3. Filtra risultati |
-| :--- | :--- | :--- |
-| <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. Seleziona unità"> | <img src="assets/win-2-scan.png" width="100%" alt="Windows - 2. Scansiona dispositivo"> | <img src="assets/win-3-results.png" width="100%" alt="Windows - 3. Filtra risultati"> |
+#### 1. Seleziona una posizione
+Avvia Drecov e seleziona l’unità o il dispositivo di archiviazione in cui i file sono andati persi.
 
-| 4. Anteprima file | 5. Salva su altro disco |
-| :--- | :--- |
-| <img src="assets/win-4-preview.png" width="100%" alt="Windows - 4. Anteprima file"> | <img src="assets/win-5-save.png" width="100%" alt="Windows - 5. Salva su altro disco"> |
+<p align="center">
+  <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. Seleziona una posizione">
+</p>
 
-### 🍎 Interfaccia macOS (`v1.0.0.1`)
+#### 2. Scansiona e vedi l’anteprima
+Scansiona la posizione scelta, filtra i risultati e visualizza l’anteprima dei file supportati quando disponibile.
 
-| 1. Seleziona unità | 2. Scansiona dispositivo | 3. Filtra risultati |
-| :--- | :--- | :--- |
-| <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. Seleziona unità"> | <img src="assets/mac-2-scan.png" width="100%" alt="macOS - 2. Scansiona dispositivo"> | <img src="assets/mac-3-results.png" width="100%" alt="macOS - 3. Filtra risultati"> |
+<p align="center">
+  <img src="assets/win-4-preview.png" width="100%" alt="Windows - 2. Scansiona e vedi l’anteprima">
+</p>
 
-| 4. Anteprima file | 5. Salva su altro disco |
-| :--- | :--- |
-| <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 4. Anteprima file"> | <img src="assets/mac-5-save.png" width="100%" alt="macOS - 5. Salva su altro disco"> |
+#### 3. Salva su un’altra unità
+Seleziona i file da ripristinare e salvali su **un dispositivo di archiviazione differente**.
+
+<p align="center">
+  <img src="assets/win-5-save.png" width="100%" alt="Windows - 3. Salva su un’altra unità">
+</p>
+
+</details>
+
+<details>
+<summary><b>🍎 Interfaccia macOS (v1.0.0.1)</b></summary>
+<br>
+
+#### 1. Seleziona una posizione
+Avvia Drecov e seleziona l’unità o il dispositivo di archiviazione in cui i file sono andati persi.
+
+<p align="center">
+  <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. Seleziona una posizione">
+</p>
+
+#### 2. Scansiona e vedi l’anteprima
+Scansiona la posizione scelta, filtra i risultati e visualizza l’anteprima dei file supportati quando disponibile.
+
+<p align="center">
+  <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 2. Scansiona e vedi l’anteprima">
+</p>
+
+#### 3. Salva su un’altra unità
+Seleziona i file da ripristinare e salvali su **un dispositivo di archiviazione differente**.
+
+<p align="center">
+  <img src="assets/mac-5-save.png" width="100%" alt="macOS - 3. Salva su un’altra unità">
+</p>
+
+</details>
 
 ---
 

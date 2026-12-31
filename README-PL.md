@@ -86,31 +86,61 @@
 
 <h2 id="workflow" dir="auto">Jak to działa</h2>
 
-1. **Wybierz lokalizację** — Uruchom Drecov i wybierz dysk lub nośnik pamięci, na którym utracono pliki.
-2. **Skanuj i sprawdź podgląd** — Przeskanuj wybraną lokalizację, filtruj wyniki i sprawdź podgląd obsługiwanych plików, gdy jest dostępny.
-3. **Zapisz na innym dysku** — Zaznacz pliki do przywrócenia i zapisz je na **innym urządzeniu pamięci masowej**.
-
 *Program Drecov posiada interfejs w języku polskim; poniższe zrzuty ekranu pokazują oddzielnie rzeczywisty interfejs dla Windows oraz macOS (przedstawiony poglądowo w wersji angielskiej).*
 
-### 🖥️ Interfejs Windows (`v2.1.5.0`)
+<details open>
+<summary><b>🖥️ Interfejs Windows (v2.1.5.0)</b></summary>
+<br>
 
-| 1. Wybierz nośnik | 2. Skanuj urządzenie | 3. Filtruj wyniki |
-| :--- | :--- | :--- |
-| <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. Wybierz nośnik"> | <img src="assets/win-2-scan.png" width="100%" alt="Windows - 2. Skanuj urządzenie"> | <img src="assets/win-3-results.png" width="100%" alt="Windows - 3. Filtruj wyniki"> |
+#### 1. Wybierz lokalizację
+Uruchom Drecov i wybierz dysk lub nośnik pamięci, na którym utracono pliki.
 
-| 4. Podgląd plików | 5. Zapisz na innym dysku |
-| :--- | :--- |
-| <img src="assets/win-4-preview.png" width="100%" alt="Windows - 4. Podgląd plików"> | <img src="assets/win-5-save.png" width="100%" alt="Windows - 5. Zapisz na innym dysku"> |
+<p align="center">
+  <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. Wybierz lokalizację">
+</p>
 
-### 🍎 Interfejs macOS (`v1.0.0.1`)
+#### 2. Skanuj i sprawdź podgląd
+Przeskanuj wybraną lokalizację, filtruj wyniki i sprawdź podgląd obsługiwanych plików, gdy jest dostępny.
 
-| 1. Wybierz nośnik | 2. Skanuj urządzenie | 3. Filtruj wyniki |
-| :--- | :--- | :--- |
-| <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. Wybierz nośnik"> | <img src="assets/mac-2-scan.png" width="100%" alt="macOS - 2. Skanuj urządzenie"> | <img src="assets/mac-3-results.png" width="100%" alt="macOS - 3. Filtruj wyniki"> |
+<p align="center">
+  <img src="assets/win-4-preview.png" width="100%" alt="Windows - 2. Skanuj i sprawdź podgląd">
+</p>
 
-| 4. Podgląd plików | 5. Zapisz na innym dysku |
-| :--- | :--- |
-| <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 4. Podgląd plików"> | <img src="assets/mac-5-save.png" width="100%" alt="macOS - 5. Zapisz na innym dysku"> |
+#### 3. Zapisz na innym dysku
+Zaznacz pliki do przywrócenia i zapisz je na **innym urządzeniu pamięci masowej**.
+
+<p align="center">
+  <img src="assets/win-5-save.png" width="100%" alt="Windows - 3. Zapisz na innym dysku">
+</p>
+
+</details>
+
+<details>
+<summary><b>🍎 Interfejs macOS (v1.0.0.1)</b></summary>
+<br>
+
+#### 1. Wybierz lokalizację
+Uruchom Drecov i wybierz dysk lub nośnik pamięci, na którym utracono pliki.
+
+<p align="center">
+  <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. Wybierz lokalizację">
+</p>
+
+#### 2. Skanuj i sprawdź podgląd
+Przeskanuj wybraną lokalizację, filtruj wyniki i sprawdź podgląd obsługiwanych plików, gdy jest dostępny.
+
+<p align="center">
+  <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 2. Skanuj i sprawdź podgląd">
+</p>
+
+#### 3. Zapisz na innym dysku
+Zaznacz pliki do przywrócenia i zapisz je na **innym urządzeniu pamięci masowej**.
+
+<p align="center">
+  <img src="assets/mac-5-save.png" width="100%" alt="macOS - 3. Zapisz na innym dysku">
+</p>
+
+</details>
 
 ---
 

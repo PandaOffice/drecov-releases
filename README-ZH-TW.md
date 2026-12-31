@@ -86,31 +86,61 @@
 
 <h2 id="workflow" dir="auto">三步驟使用流程</h2>
 
-1. **選擇儲存位置** — 啟動 Drecov，選擇遺失檔案所在的磁碟或儲存裝置。
-2. **掃描與預覽** — 掃描所選位置，瀏覽、搜尋或篩選掃描結果，並在可用時預覽受支援的檔案以確認所需內容。
-3. **儲存至其他磁碟** — 勾選需要還原的檔案，並將其儲存至 **另一顆儲存裝置**。
-
 *Drecov 軟體內建繁體中文介面；下方分別展示 Windows 版與 macOS 版的真實軟體畫面（以英文介面示意）。*
 
-### 🖥️ Windows 版實機介面 (`v2.1.5.0`)
+<details open>
+<summary><b>🖥️ Windows 版實機介面 (v2.1.5.0)</b></summary>
+<br>
 
-| 1. 選擇位置 | 2. 掃描儲存裝置 | 3. 瀏覽與篩選結果 |
-| :--- | :--- | :--- |
-| <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. 選擇位置"> | <img src="assets/win-2-scan.png" width="100%" alt="Windows - 2. 掃描儲存裝置"> | <img src="assets/win-3-results.png" width="100%" alt="Windows - 3. 瀏覽與篩選結果"> |
+#### 1. 選擇儲存位置
+啟動 Drecov，選擇遺失檔案所在的磁碟或儲存裝置。
 
-| 4. 預覽支援的檔案 | 5. 儲存至其他磁碟 |
-| :--- | :--- |
-| <img src="assets/win-4-preview.png" width="100%" alt="Windows - 4. 預覽支援的檔案"> | <img src="assets/win-5-save.png" width="100%" alt="Windows - 5. 儲存至其他磁碟"> |
+<p align="center">
+  <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. 選擇儲存位置">
+</p>
 
-### 🍎 macOS 版實機介面 (`v1.0.0.1`)
+#### 2. 掃描與預覽
+掃描所選位置，瀏覽、搜尋或篩選掃描結果，並在可用時預覽受支援的檔案以確認所需內容。
 
-| 1. 選擇位置 | 2. 掃描儲存裝置 | 3. 瀏覽與篩選結果 |
-| :--- | :--- | :--- |
-| <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. 選擇位置"> | <img src="assets/mac-2-scan.png" width="100%" alt="macOS - 2. 掃描儲存裝置"> | <img src="assets/mac-3-results.png" width="100%" alt="macOS - 3. 瀏覽與篩選結果"> |
+<p align="center">
+  <img src="assets/win-4-preview.png" width="100%" alt="Windows - 2. 掃描與預覽">
+</p>
 
-| 4. 預覽支援的檔案 | 5. 儲存至其他磁碟 |
-| :--- | :--- |
-| <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 4. 預覽支援的檔案"> | <img src="assets/mac-5-save.png" width="100%" alt="macOS - 5. 儲存至其他磁碟"> |
+#### 3. 儲存至其他磁碟
+勾選需要還原的檔案，並將其儲存至 **另一顆儲存裝置**。
+
+<p align="center">
+  <img src="assets/win-5-save.png" width="100%" alt="Windows - 3. 儲存至其他磁碟">
+</p>
+
+</details>
+
+<details>
+<summary><b>🍎 macOS 版實機介面 (v1.0.0.1)</b></summary>
+<br>
+
+#### 1. 選擇儲存位置
+啟動 Drecov，選擇遺失檔案所在的磁碟或儲存裝置。
+
+<p align="center">
+  <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. 選擇儲存位置">
+</p>
+
+#### 2. 掃描與預覽
+掃描所選位置，瀏覽、搜尋或篩選掃描結果，並在可用時預覽受支援的檔案以確認所需內容。
+
+<p align="center">
+  <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 2. 掃描與預覽">
+</p>
+
+#### 3. 儲存至其他磁碟
+勾選需要還原的檔案，並將其儲存至 **另一顆儲存裝置**。
+
+<p align="center">
+  <img src="assets/mac-5-save.png" width="100%" alt="macOS - 3. 儲存至其他磁碟">
+</p>
+
+</details>
 
 ---
 

@@ -86,31 +86,61 @@
 
 <h2 id="workflow" dir="auto">3ステップでの使い方</h2>
 
-1. **保存場所を選択** — Drecov を起動し、ファイルを紛失したドライブまたはストレージデバイスを選択します。
-2. **スキャンとプレビュー** — 対象をスキャンして結果を検索・絞り込み、利用可能な場合は対応ファイルをプレビューして確認します。
-3. **別のドライブへ保存** — 復元したいファイルを選択し、**別のストレージデバイス** に保存します。
-
 *Drecov アプリ本体は日本語 UI に対応しています。以下のスクリーンショットは Windows 版と macOS 版それぞれの実際の製品画面です（英語 UI での表示例）。*
 
-### 🖥️ Windows 版画面 (`v2.1.5.0`)
+<details open>
+<summary><b>🖥️ Windows 版画面 (v2.1.5.0)</b></summary>
+<br>
 
-| 1. ドライブ選択 | 2. スキャン実行 | 3. 結果の絞り込み |
-| :--- | :--- | :--- |
-| <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. ドライブ選択"> | <img src="assets/win-2-scan.png" width="100%" alt="Windows - 2. スキャン実行"> | <img src="assets/win-3-results.png" width="100%" alt="Windows - 3. 結果の絞り込み"> |
+#### 1. 保存場所を選択
+Drecov を起動し、ファイルを紛失したドライブまたはストレージデバイスを選択します。
 
-| 4. ファイルプレビュー | 5. 別ドライブへ保存 |
-| :--- | :--- |
-| <img src="assets/win-4-preview.png" width="100%" alt="Windows - 4. ファイルプレビュー"> | <img src="assets/win-5-save.png" width="100%" alt="Windows - 5. 別ドライブへ保存"> |
+<p align="center">
+  <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. 保存場所を選択">
+</p>
 
-### 🍎 macOS 版画面 (`v1.0.0.1`)
+#### 2. スキャンとプレビュー
+対象をスキャンして結果を検索・絞り込み、利用可能な場合は対応ファイルをプレビューして確認します。
 
-| 1. ドライブ選択 | 2. スキャン実行 | 3. 結果の絞り込み |
-| :--- | :--- | :--- |
-| <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. ドライブ選択"> | <img src="assets/mac-2-scan.png" width="100%" alt="macOS - 2. スキャン実行"> | <img src="assets/mac-3-results.png" width="100%" alt="macOS - 3. 結果の絞り込み"> |
+<p align="center">
+  <img src="assets/win-4-preview.png" width="100%" alt="Windows - 2. スキャンとプレビュー">
+</p>
 
-| 4. ファイルプレビュー | 5. 別ドライブへ保存 |
-| :--- | :--- |
-| <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 4. ファイルプレビュー"> | <img src="assets/mac-5-save.png" width="100%" alt="macOS - 5. 別ドライブへ保存"> |
+#### 3. 別のドライブへ保存
+復元したいファイルを選択し、**別のストレージデバイス** に保存します。
+
+<p align="center">
+  <img src="assets/win-5-save.png" width="100%" alt="Windows - 3. 別のドライブへ保存">
+</p>
+
+</details>
+
+<details>
+<summary><b>🍎 macOS 版画面 (v1.0.0.1)</b></summary>
+<br>
+
+#### 1. 保存場所を選択
+Drecov を起動し、ファイルを紛失したドライブまたはストレージデバイスを選択します。
+
+<p align="center">
+  <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. 保存場所を選択">
+</p>
+
+#### 2. スキャンとプレビュー
+対象をスキャンして結果を検索・絞り込み、利用可能な場合は対応ファイルをプレビューして確認します。
+
+<p align="center">
+  <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 2. スキャンとプレビュー">
+</p>
+
+#### 3. 別のドライブへ保存
+復元したいファイルを選択し、**別のストレージデバイス** に保存します。
+
+<p align="center">
+  <img src="assets/mac-5-save.png" width="100%" alt="macOS - 3. 別のドライブへ保存">
+</p>
+
+</details>
 
 ---
 

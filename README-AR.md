@@ -86,31 +86,61 @@
 
 <h2 id="workflow" dir="auto">كيف يعمل البرنامج؟</h2>
 
-1. **اختر موقع التخزين** — افتح برنامج Drecov وحدد القرص أو جهاز التخزين الذي فُقدت منه ملفاتك.
-2. **الفحص والمعاينة** — افحص الموقع المحدد، وابحث أو صفِّ النتائج، وعاين الملفات المدعومة عند توفر المعاينة.
-3. **الحفظ على قرص آخر** — حدد الملفات التي ترغب في استرجاعها واحفظها على **جهاز تخزين مختلف**.
-
 *يدعم برنامج Drecov الواجهة العربية داخل التطبيق؛ وتوضّح اللقطات أدناه الواجهة الفعلية لإصداري Windows وmacOS بشكل منفصل (معروضة بالواجهة الإنجليزية للتوضيح).*
 
-### 🖥️ واجهة نظام Windows (`v2.1.5.0`)
+<details open>
+<summary><b>🖥️ واجهة نظام Windows (v2.1.5.0)</b></summary>
+<br>
 
-| 1. اختيار القرص | 2. فحص الجهاز | 3. تصفية النتائج |
-| :--- | :--- | :--- |
-| <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. اختيار القرص"> | <img src="assets/win-2-scan.png" width="100%" alt="Windows - 2. فحص الجهاز"> | <img src="assets/win-3-results.png" width="100%" alt="Windows - 3. تصفية النتائج"> |
+#### 1. اختر موقع التخزين
+افتح برنامج Drecov وحدد القرص أو جهاز التخزين الذي فُقدت منه ملفاتك.
 
-| 4. معاينة الملفات | 5. الحفظ على قرص آخر |
-| :--- | :--- |
-| <img src="assets/win-4-preview.png" width="100%" alt="Windows - 4. معاينة الملفات"> | <img src="assets/win-5-save.png" width="100%" alt="Windows - 5. الحفظ على قرص آخر"> |
+<p align="center">
+  <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. اختر موقع التخزين">
+</p>
 
-### 🍎 واجهة نظام macOS (`v1.0.0.1`)
+#### 2. الفحص والمعاينة
+افحص الموقع المحدد، وابحث أو صفِّ النتائج، وعاين الملفات المدعومة عند توفر المعاينة.
 
-| 1. اختيار القرص | 2. فحص الجهاز | 3. تصفية النتائج |
-| :--- | :--- | :--- |
-| <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. اختيار القرص"> | <img src="assets/mac-2-scan.png" width="100%" alt="macOS - 2. فحص الجهاز"> | <img src="assets/mac-3-results.png" width="100%" alt="macOS - 3. تصفية النتائج"> |
+<p align="center">
+  <img src="assets/win-4-preview.png" width="100%" alt="Windows - 2. الفحص والمعاينة">
+</p>
 
-| 4. معاينة الملفات | 5. الحفظ على قرص آخر |
-| :--- | :--- |
-| <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 4. معاينة الملفات"> | <img src="assets/mac-5-save.png" width="100%" alt="macOS - 5. الحفظ على قرص آخر"> |
+#### 3. الحفظ على قرص آخر
+حدد الملفات التي ترغب في استرجاعها واحفظها على **جهاز تخزين مختلف**.
+
+<p align="center">
+  <img src="assets/win-5-save.png" width="100%" alt="Windows - 3. الحفظ على قرص آخر">
+</p>
+
+</details>
+
+<details>
+<summary><b>🍎 واجهة نظام macOS (v1.0.0.1)</b></summary>
+<br>
+
+#### 1. اختر موقع التخزين
+افتح برنامج Drecov وحدد القرص أو جهاز التخزين الذي فُقدت منه ملفاتك.
+
+<p align="center">
+  <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. اختر موقع التخزين">
+</p>
+
+#### 2. الفحص والمعاينة
+افحص الموقع المحدد، وابحث أو صفِّ النتائج، وعاين الملفات المدعومة عند توفر المعاينة.
+
+<p align="center">
+  <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 2. الفحص والمعاينة">
+</p>
+
+#### 3. الحفظ على قرص آخر
+حدد الملفات التي ترغب في استرجاعها واحفظها على **جهاز تخزين مختلف**.
+
+<p align="center">
+  <img src="assets/mac-5-save.png" width="100%" alt="macOS - 3. الحفظ على قرص آخر">
+</p>
+
+</details>
 
 ---
 

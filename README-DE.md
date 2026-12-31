@@ -86,31 +86,61 @@
 
 <h2 id="workflow" dir="auto">So funktioniert es</h2>
 
-1. **Speicherort auswählen** — Starten Sie Drecov und wählen Sie das Laufwerk oder Speichermedium aus, auf dem Dateien verloren gingen.
-2. **Scannen & Vorschau** — Scannen Sie den gewählten Speicherort, filtern Sie Ergebnisse und prüfen Sie unterstützte Dateien sofern verfügbar in der Vorschau.
-3. **Auf anderem Laufwerk speichern** — Wählen Sie die gewünschten Dateien aus und speichern Sie diese auf **einem anderen Datenträger**.
-
 *Drecov bietet eine deutsche Benutzeroberfläche in der App; die folgenden Screenshots zeigen getrennt die echte Windows- und macOS-Oberfläche (zur Veranschaulichung auf Englisch).* 
 
-### 🖥️ Windows-Oberfläche (`v2.1.5.0`)
+<details open>
+<summary><b>🖥️ Windows-Oberfläche (v2.1.5.0)</b></summary>
+<br>
 
-| 1. Laufwerk wählen | 2. Medium scannen | 3. Ergebnisse filtern |
-| :--- | :--- | :--- |
-| <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. Laufwerk wählen"> | <img src="assets/win-2-scan.png" width="100%" alt="Windows - 2. Medium scannen"> | <img src="assets/win-3-results.png" width="100%" alt="Windows - 3. Ergebnisse filtern"> |
+#### 1. Speicherort auswählen
+Starten Sie Drecov und wählen Sie das Laufwerk oder Speichermedium aus, auf dem Dateien verloren gingen.
 
-| 4. Dateivorschau | 5. Separat speichern |
-| :--- | :--- |
-| <img src="assets/win-4-preview.png" width="100%" alt="Windows - 4. Dateivorschau"> | <img src="assets/win-5-save.png" width="100%" alt="Windows - 5. Separat speichern"> |
+<p align="center">
+  <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. Speicherort auswählen">
+</p>
 
-### 🍎 macOS-Oberfläche (`v1.0.0.1`)
+#### 2. Scannen & Vorschau
+Scannen Sie den gewählten Speicherort, filtern Sie Ergebnisse und prüfen Sie unterstützte Dateien sofern verfügbar in der Vorschau.
 
-| 1. Laufwerk wählen | 2. Medium scannen | 3. Ergebnisse filtern |
-| :--- | :--- | :--- |
-| <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. Laufwerk wählen"> | <img src="assets/mac-2-scan.png" width="100%" alt="macOS - 2. Medium scannen"> | <img src="assets/mac-3-results.png" width="100%" alt="macOS - 3. Ergebnisse filtern"> |
+<p align="center">
+  <img src="assets/win-4-preview.png" width="100%" alt="Windows - 2. Scannen & Vorschau">
+</p>
 
-| 4. Dateivorschau | 5. Separat speichern |
-| :--- | :--- |
-| <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 4. Dateivorschau"> | <img src="assets/mac-5-save.png" width="100%" alt="macOS - 5. Separat speichern"> |
+#### 3. Auf anderem Laufwerk speichern
+Wählen Sie die gewünschten Dateien aus und speichern Sie diese auf **einem anderen Datenträger**.
+
+<p align="center">
+  <img src="assets/win-5-save.png" width="100%" alt="Windows - 3. Auf anderem Laufwerk speichern">
+</p>
+
+</details>
+
+<details>
+<summary><b>🍎 macOS-Oberfläche (v1.0.0.1)</b></summary>
+<br>
+
+#### 1. Speicherort auswählen
+Starten Sie Drecov und wählen Sie das Laufwerk oder Speichermedium aus, auf dem Dateien verloren gingen.
+
+<p align="center">
+  <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. Speicherort auswählen">
+</p>
+
+#### 2. Scannen & Vorschau
+Scannen Sie den gewählten Speicherort, filtern Sie Ergebnisse und prüfen Sie unterstützte Dateien sofern verfügbar in der Vorschau.
+
+<p align="center">
+  <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 2. Scannen & Vorschau">
+</p>
+
+#### 3. Auf anderem Laufwerk speichern
+Wählen Sie die gewünschten Dateien aus und speichern Sie diese auf **einem anderen Datenträger**.
+
+<p align="center">
+  <img src="assets/mac-5-save.png" width="100%" alt="macOS - 3. Auf anderem Laufwerk speichern">
+</p>
+
+</details>
 
 ---
 

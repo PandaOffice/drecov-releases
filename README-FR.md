@@ -86,31 +86,61 @@
 
 <h2 id="workflow" dir="auto">Fonctionnement</h2>
 
-1. **Sélectionner un emplacement** — Lancez Drecov et sélectionnez le lecteur ou le support où vos fichiers ont disparu.
-2. **Analyser et prévisualiser** — Analysez l’emplacement choisi, filtrez les résultats et prévisualisez les fichiers pris en charge lorsque disponible.
-3. **Enregistrer sur un autre lecteur** — Sélectionnez les fichiers souhaités et enregistrez-les sur **un support de stockage différent**.
-
 *Drecov intègre une interface en français dans l’application ; les captures ci-dessous présentent séparément les interfaces réelles Windows et macOS (affichées en anglais à titre d’illustration).*
 
-### 🖥️ Interface Windows (`v2.1.5.0`)
+<details open>
+<summary><b>🖥️ Interface Windows (v2.1.5.0)</b></summary>
+<br>
 
-| 1. Choisir le lecteur | 2. Analyser le support | 3. Parcourir & filtrer |
-| :--- | :--- | :--- |
-| <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. Choisir le lecteur"> | <img src="assets/win-2-scan.png" width="100%" alt="Windows - 2. Analyser le support"> | <img src="assets/win-3-results.png" width="100%" alt="Windows - 3. Parcourir & filtrer"> |
+#### 1. Sélectionner un emplacement
+Lancez Drecov et sélectionnez le lecteur ou le support où vos fichiers ont disparu.
 
-| 4. Aperçu des fichiers | 5. Enregistrer ailleurs |
-| :--- | :--- |
-| <img src="assets/win-4-preview.png" width="100%" alt="Windows - 4. Aperçu des fichiers"> | <img src="assets/win-5-save.png" width="100%" alt="Windows - 5. Enregistrer ailleurs"> |
+<p align="center">
+  <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. Sélectionner un emplacement">
+</p>
 
-### 🍎 Interface macOS (`v1.0.0.1`)
+#### 2. Analyser et prévisualiser
+Analysez l’emplacement choisi, filtrez les résultats et prévisualisez les fichiers pris en charge lorsque disponible.
 
-| 1. Choisir le lecteur | 2. Analyser le support | 3. Parcourir & filtrer |
-| :--- | :--- | :--- |
-| <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. Choisir le lecteur"> | <img src="assets/mac-2-scan.png" width="100%" alt="macOS - 2. Analyser le support"> | <img src="assets/mac-3-results.png" width="100%" alt="macOS - 3. Parcourir & filtrer"> |
+<p align="center">
+  <img src="assets/win-4-preview.png" width="100%" alt="Windows - 2. Analyser et prévisualiser">
+</p>
 
-| 4. Aperçu des fichiers | 5. Enregistrer ailleurs |
-| :--- | :--- |
-| <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 4. Aperçu des fichiers"> | <img src="assets/mac-5-save.png" width="100%" alt="macOS - 5. Enregistrer ailleurs"> |
+#### 3. Enregistrer sur un autre lecteur
+Sélectionnez les fichiers souhaités et enregistrez-les sur **un support de stockage différent**.
+
+<p align="center">
+  <img src="assets/win-5-save.png" width="100%" alt="Windows - 3. Enregistrer sur un autre lecteur">
+</p>
+
+</details>
+
+<details>
+<summary><b>🍎 Interface macOS (v1.0.0.1)</b></summary>
+<br>
+
+#### 1. Sélectionner un emplacement
+Lancez Drecov et sélectionnez le lecteur ou le support où vos fichiers ont disparu.
+
+<p align="center">
+  <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. Sélectionner un emplacement">
+</p>
+
+#### 2. Analyser et prévisualiser
+Analysez l’emplacement choisi, filtrez les résultats et prévisualisez les fichiers pris en charge lorsque disponible.
+
+<p align="center">
+  <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 2. Analyser et prévisualiser">
+</p>
+
+#### 3. Enregistrer sur un autre lecteur
+Sélectionnez les fichiers souhaités et enregistrez-les sur **un support de stockage différent**.
+
+<p align="center">
+  <img src="assets/mac-5-save.png" width="100%" alt="macOS - 3. Enregistrer sur un autre lecteur">
+</p>
+
+</details>
 
 ---
 

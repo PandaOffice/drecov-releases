@@ -86,31 +86,61 @@
 
 <h2 id="workflow" dir="auto">Hoe het werkt</h2>
 
-1. **Selecteer een locatie** — Start Drecov en selecteer de schijf of het opslagapparaat waarop uw bestanden verloren zijn gegaan.
-2. **Scannen & voorbeeld bekijken** — Scan de gekozen locatie, filter resultaten en bekijk ondersteunde bestanden vooraf indien beschikbaar.
-3. **Opslaan op andere schijf** — Selecteer de bestanden die u wilt herstellen en sla ze op **een ander opslagapparaat** op.
-
 *Drecov ondersteunt een Nederlandstalige interface in de app; de schermafbeeldingen hieronder tonen afzonderlijk de echte Windows- en macOS-interface (ter illustratie weergegeven in het Engels).*
 
-### 🖥️ Windows-interface (`v2.1.5.0`)
+<details open>
+<summary><b>🖥️ Windows-interface (v2.1.5.0)</b></summary>
+<br>
 
-| 1. Schijf kiezen | 2. Apparaat scannen | 3. Resultaten filteren |
-| :--- | :--- | :--- |
-| <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. Schijf kiezen"> | <img src="assets/win-2-scan.png" width="100%" alt="Windows - 2. Apparaat scannen"> | <img src="assets/win-3-results.png" width="100%" alt="Windows - 3. Resultaten filteren"> |
+#### 1. Selecteer een locatie
+Start Drecov en selecteer de schijf of het opslagapparaat waarop uw bestanden verloren zijn gegaan.
 
-| 4. Voorbeeldweergave | 5. Apart opslaan |
-| :--- | :--- |
-| <img src="assets/win-4-preview.png" width="100%" alt="Windows - 4. Voorbeeldweergave"> | <img src="assets/win-5-save.png" width="100%" alt="Windows - 5. Apart opslaan"> |
+<p align="center">
+  <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. Selecteer een locatie">
+</p>
 
-### 🍎 macOS-interface (`v1.0.0.1`)
+#### 2. Scannen & voorbeeld bekijken
+Scan de gekozen locatie, filter resultaten en bekijk ondersteunde bestanden vooraf indien beschikbaar.
 
-| 1. Schijf kiezen | 2. Apparaat scannen | 3. Resultaten filteren |
-| :--- | :--- | :--- |
-| <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. Schijf kiezen"> | <img src="assets/mac-2-scan.png" width="100%" alt="macOS - 2. Apparaat scannen"> | <img src="assets/mac-3-results.png" width="100%" alt="macOS - 3. Resultaten filteren"> |
+<p align="center">
+  <img src="assets/win-4-preview.png" width="100%" alt="Windows - 2. Scannen & voorbeeld bekijken">
+</p>
 
-| 4. Voorbeeldweergave | 5. Apart opslaan |
-| :--- | :--- |
-| <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 4. Voorbeeldweergave"> | <img src="assets/mac-5-save.png" width="100%" alt="macOS - 5. Apart opslaan"> |
+#### 3. Opslaan op andere schijf
+Selecteer de bestanden die u wilt herstellen en sla ze op **een ander opslagapparaat** op.
+
+<p align="center">
+  <img src="assets/win-5-save.png" width="100%" alt="Windows - 3. Opslaan op andere schijf">
+</p>
+
+</details>
+
+<details>
+<summary><b>🍎 macOS-interface (v1.0.0.1)</b></summary>
+<br>
+
+#### 1. Selecteer een locatie
+Start Drecov en selecteer de schijf of het opslagapparaat waarop uw bestanden verloren zijn gegaan.
+
+<p align="center">
+  <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. Selecteer een locatie">
+</p>
+
+#### 2. Scannen & voorbeeld bekijken
+Scan de gekozen locatie, filter resultaten en bekijk ondersteunde bestanden vooraf indien beschikbaar.
+
+<p align="center">
+  <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 2. Scannen & voorbeeld bekijken">
+</p>
+
+#### 3. Opslaan op andere schijf
+Selecteer de bestanden die u wilt herstellen en sla ze op **een ander opslagapparaat** op.
+
+<p align="center">
+  <img src="assets/mac-5-save.png" width="100%" alt="macOS - 3. Opslaan op andere schijf">
+</p>
+
+</details>
 
 ---
 

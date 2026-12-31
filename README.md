@@ -101,29 +101,61 @@
 
 ## How It Works
 
-1. **Select a Location** — Launch Drecov and select the drive or storage device where your files were lost.
-2. **Scan and Preview** — Scan the selected location, browse or filter scan results, and preview supported files when available to identify the ones you need.
-3. **Recover Your Files** — Select the files you want to restore and save them to a **different storage device**.
+Recover lost or deleted files in **3 simple steps** — select the drive, scan and preview supported files, and save them to a different storage device.
 
-### 🖥️ Windows Interface (`v2.1.5.0`)
+<details open>
+<summary><b>🖥️ Windows Interface (v2.1.5.0) — 3-Step Visual Guide</b></summary>
+<br>
 
-| 1. Select Location | 2. Scan Storage Device | 3. Browse & Filter Results |
-| :--- | :--- | :--- |
-| <img src="assets/win-1-select.png" width="100%" alt="Windows Step 1: Select drive or disk partition"> | <img src="assets/win-2-scan.png" width="100%" alt="Windows Step 2: Scan completed summary"> | <img src="assets/win-3-results.png" width="100%" alt="Windows Step 3: Filter scan results by file type"> |
+#### Step 1 · Select a Location
+Launch Drecov and select the drive, partition, USB flash drive, or SD card where your files were lost.
 
-| 4. Preview Supported Files | 5. Save to a Different Drive |
-| :--- | :--- |
-| <img src="assets/win-4-preview.png" width="100%" alt="Windows Step 4: Preview photo before recovery"> | <img src="assets/win-5-save.png" width="100%" alt="Windows Step 5: Choose a separate destination path"> |
+<p align="center">
+  <img src="assets/win-1-select.png" width="100%" alt="Windows Step 1: Select a location to start recovery">
+</p>
 
-### 🍎 macOS Interface (`v1.0.0.1`)
+#### Step 2 · Scan and Preview
+Scan the selected location, filter results by type, size, or date, and preview supported files when available before recovery.
 
-| 1. Select Location | 2. Scan Storage Device | 3. Browse Scan Results |
-| :--- | :--- | :--- |
-| <img src="assets/mac-1-select.png" width="100%" alt="macOS Step 1: Select volume or location on Mac"> | <img src="assets/mac-2-scan.png" width="100%" alt="macOS Step 2: Scan completed on Mac"> | <img src="assets/mac-3-results.png" width="100%" alt="macOS Step 3: Browse directory results on Mac"> |
+<p align="center">
+  <img src="assets/win-4-preview.png" width="100%" alt="Windows Step 2: Scan results and preview supported files">
+</p>
 
-| 4. Preview Supported Files | 5. Save to a Different Drive |
-| :--- | :--- |
-| <img src="assets/mac-4-preview.png" width="100%" alt="macOS Step 4: Preview supported file on Mac"> | <img src="assets/mac-5-save.png" width="100%" alt="macOS Step 5: Select destination drive on Mac"> |
+#### Step 3 · Save to a Different Drive
+Select the files you want to restore and save them to a **different storage device** to avoid overwriting recoverable data.
+
+<p align="center">
+  <img src="assets/win-5-save.png" width="100%" alt="Windows Step 3: Select a separate drive to save recovered files">
+</p>
+
+</details>
+
+<details>
+<summary><b>🍎 macOS Interface (v1.0.0.1) — Click to Expand 3-Step Visual Guide</b></summary>
+<br>
+
+#### Step 1 · Select a Location
+Launch Drecov on macOS and select your volume, external drive, USB/SD card, or Quick Access location (`Desktop`, `Trash`, `Documents`).
+
+<p align="center">
+  <img src="assets/mac-1-select.png" width="100%" alt="macOS Step 1: Select a location to start recovery">
+</p>
+
+#### Step 2 · Scan and Preview
+Browse or filter scan results and preview supported documents, presentations, or photos when available before restoring.
+
+<p align="center">
+  <img src="assets/mac-4-preview.png" width="100%" alt="macOS Step 2: Preview supported files before recovery">
+</p>
+
+#### Step 3 · Save to a Different Drive
+Choose a **different storage device** as your save destination so you never overwrite remaining recoverable data on the source volume.
+
+<p align="center">
+  <img src="assets/mac-5-save.png" width="100%" alt="macOS Step 3: Choose a separate drive to save recovered files">
+</p>
+
+</details>
 
 ---
 

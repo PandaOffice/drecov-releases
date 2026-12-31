@@ -86,31 +86,61 @@
 
 <h2 id="workflow" dir="auto">Como funciona</h2>
 
-1. **Selecionar um local** — Abra o Drecov e selecione a unidade ou dispositivo de armazenamento onde seus arquivos foram perdidos.
-2. **Verificar e pré-visualizar** — Verifique o local selecionado, filtre resultados e pré-visualize arquivos compatíveis quando disponível.
-3. **Salvar em outra unidade** — Selecione os arquivos que deseja restaurar e salve-os em **um dispositivo de armazenamento diferente**.
-
 *O Drecov inclui interface em português no aplicativo; as capturas abaixo exibem separadamente as interfaces reais para Windows e macOS (mostradas em inglês para ilustração).*
 
-### 🖥️ Interface do Windows (`v2.1.5.0`)
+<details open>
+<summary><b>🖥️ Interface do Windows (v2.1.5.0)</b></summary>
+<br>
 
-| 1. Selecionar unidade | 2. Verificar dispositivo | 3. Filtrar resultados |
-| :--- | :--- | :--- |
-| <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. Selecionar unidade"> | <img src="assets/win-2-scan.png" width="100%" alt="Windows - 2. Verificar dispositivo"> | <img src="assets/win-3-results.png" width="100%" alt="Windows - 3. Filtrar resultados"> |
+#### 1. Selecionar um local
+Abra o Drecov e selecione a unidade ou dispositivo de armazenamento onde seus arquivos foram perdidos.
 
-| 4. Pré-visualizar | 5. Salvar em outro disco |
-| :--- | :--- |
-| <img src="assets/win-4-preview.png" width="100%" alt="Windows - 4. Pré-visualizar"> | <img src="assets/win-5-save.png" width="100%" alt="Windows - 5. Salvar em outro disco"> |
+<p align="center">
+  <img src="assets/win-1-select.png" width="100%" alt="Windows - 1. Selecionar um local">
+</p>
 
-### 🍎 Interface do macOS (`v1.0.0.1`)
+#### 2. Verificar e pré-visualizar
+Verifique o local selecionado, filtre resultados e pré-visualize arquivos compatíveis quando disponível.
 
-| 1. Selecionar unidade | 2. Verificar dispositivo | 3. Filtrar resultados |
-| :--- | :--- | :--- |
-| <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. Selecionar unidade"> | <img src="assets/mac-2-scan.png" width="100%" alt="macOS - 2. Verificar dispositivo"> | <img src="assets/mac-3-results.png" width="100%" alt="macOS - 3. Filtrar resultados"> |
+<p align="center">
+  <img src="assets/win-4-preview.png" width="100%" alt="Windows - 2. Verificar e pré-visualizar">
+</p>
 
-| 4. Pré-visualizar | 5. Salvar em outro disco |
-| :--- | :--- |
-| <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 4. Pré-visualizar"> | <img src="assets/mac-5-save.png" width="100%" alt="macOS - 5. Salvar em outro disco"> |
+#### 3. Salvar em outra unidade
+Selecione os arquivos que deseja restaurar e salve-os em **um dispositivo de armazenamento diferente**.
+
+<p align="center">
+  <img src="assets/win-5-save.png" width="100%" alt="Windows - 3. Salvar em outra unidade">
+</p>
+
+</details>
+
+<details>
+<summary><b>🍎 Interface do macOS (v1.0.0.1)</b></summary>
+<br>
+
+#### 1. Selecionar um local
+Abra o Drecov e selecione a unidade ou dispositivo de armazenamento onde seus arquivos foram perdidos.
+
+<p align="center">
+  <img src="assets/mac-1-select.png" width="100%" alt="macOS - 1. Selecionar um local">
+</p>
+
+#### 2. Verificar e pré-visualizar
+Verifique o local selecionado, filtre resultados e pré-visualize arquivos compatíveis quando disponível.
+
+<p align="center">
+  <img src="assets/mac-4-preview.png" width="100%" alt="macOS - 2. Verificar e pré-visualizar">
+</p>
+
+#### 3. Salvar em outra unidade
+Selecione os arquivos que deseja restaurar e salve-os em **um dispositivo de armazenamento diferente**.
+
+<p align="center">
+  <img src="assets/mac-5-save.png" width="100%" alt="macOS - 3. Salvar em outra unidade">
+</p>
+
+</details>
 
 ---
 
