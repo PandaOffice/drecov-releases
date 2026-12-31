@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 116" width="440" height="116">
+  <rect x="1" y="1" width="438" height="114" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  
+        <rect x="20" y="22" width="60" height="60" rx="14" fill="#F1F5F9"/>
+        <path transform="translate(37, 34) scale(1.15)" fill="#0F172A" d="M18.7 13.8c0-3 2.5-4.5 2.6-4.6-1.4-2.1-3.6-2.4-4.4-2.4-1.9-.2-3.6 1.1-4.6 1.1-1 0-2.4-1.1-4-1.1-2 0-3.9 1.2-5 3-2.1 3.7-.5 9.1 1.5 12.1 1 1.5 2.2 3.1 3.8 3 1.5-.1 2.1-1 3.9-1s2.4 1 4 1 2.7-1.5 3.7-2.9c1.2-1.7 1.6-3.3 1.7-3.4-.1-.1-3.2-1.2-3.2-4.8zM15.6 4.9c.8-1 1.4-2.4 1.2-3.8-1.2.1-2.7.8-3.5 1.8-.7.9-1.4 2.3-1.2 3.7 1.4.1 2.7-.7 3.5-1.7z"/>
+  <text x="96" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#0F172A">Download for macOS</text>
+  <text x="96" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#475569">Available for macOS 11.0+ · v1.0.0.1 (.DMG)</text>
+  <rect x="96" y="77" width="236" height="21" rx="5" fill="#F1F5F9"/>
+  <text x="105" y="91.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" fill="#334155">SHA-256: 6c74668e…0657 · 4.1 MB</text>
+
+  <circle cx="398" cy="58" r="18" fill="#F1F5F9"/>
+  <path d="M398 50v12m0 0l-5-5m5 5l5-5" stroke="#0284C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

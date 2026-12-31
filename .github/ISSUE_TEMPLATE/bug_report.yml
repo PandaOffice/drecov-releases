@@ -1,0 +1,83 @@
+name: "🐛 Bug Report"
+description: "Report a reproducible crash, UI glitch, or installer issue in Drecov Data Recovery."
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Privacy Notice:** This tracker is **public**. Please **do not** include license keys, order numbers, email addresses, personal recovered files, or unredacted screenshots showing private filenames. For account or personal recovery help, use our [Private Support Desk](https://support.pandaoffice.com/support/contact).
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Platform
+      description: Which platform are you running Drecov on?
+      options:
+        - Windows
+        - macOS (11.0 or later)
+    validations:
+      required: true
+
+  - type: input
+    id: os_detail
+    attributes:
+      label: OS Version & Device Details
+      description: Provide your specific Windows or macOS build.
+      placeholder: "e.g. Windows 10 / macOS 14.6"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Drecov Version
+      description: Check the version number in the application menu or installer release tag.
+      placeholder: "e.g. Windows v2.1.5.0 / macOS v1.0.0.1"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: storage
+    attributes:
+      label: Storage Device Category
+      options:
+        - Hard Disk Drive (HDD)
+        - Solid-State Drive (SSD)
+        - External Hard Drive
+        - USB Flash Drive
+        - SD Card
+        - Disk Partition
+        - Not applicable (Installer / UI issue)
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: What steps trigger the issue?
+      placeholder: |
+        1. Launch Drecov and select target storage device...
+        2. Run scan and apply file type filter...
+        3. Click Preview on a file...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. Actual Behavior
+      description: Describe what you expected to happen and any error message displayed.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Pre-Submission Privacy & Safety Check
+      options:
+        - label: I have redacted any personal filenames, email addresses, order IDs, and license keys.
+          required: true
+        - label: I confirmed Drecov was installed on a different storage device from the drive where files were lost.
+          required: false

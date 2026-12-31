@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "💳 Order, License Key & Billing Support (Private)"
+    url: https://support.pandaoffice.com/support/contact?utm_source=github&utm_medium=referral&utm_campaign=drecov&utm_content=readme_faq&utm_term=issue_billing
+    about: "For activation keys, invoice requests, plan upgrades, or refunds — please contact our private support desk. Never post order IDs or receipts publicly."
+  - name: "🛟 Personal Recovery Assistance & Diagnostic Logs (Private)"
+    url: https://support.pandaoffice.com/support/contact?utm_source=github&utm_medium=referral&utm_campaign=drecov&utm_content=readme_faq&utm_term=issue_support
+    about: "Need help with a specific drive or unopenable recovered file? Contact our engineers privately so personal filenames and screenshots remain confidential."
+  - name: "📘 Official Drecov User Guide & Troubleshooting FAQ"
+    url: https://drecov.pandaoffice.com/user-guide.html?utm_source=github&utm_medium=referral&utm_campaign=drecov&utm_content=readme_features&utm_term=issue_guide
+    about: "Read step-by-step instructions for Windows, macOS, formatted USB/SD media, and SSD TRIM recovery limits before opening an issue."

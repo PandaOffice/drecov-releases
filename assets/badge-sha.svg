@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="22" viewBox="0 0 206 22">
+  <rect width="206" height="22" rx="5" fill="#1E293B"/>
+  <rect x="79.19999999999999" width="127.2" height="22" rx="5" fill="#4F46E5"/>
+  <rect x="79.19999999999999" width="5" height="22" fill="#4F46E5"/>
+  <text x="39.599999999999994" y="14.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#E2E8F0">installer</text>
+  <text x="142.79999999999998" y="14.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#FFFFFF">SHA-256 Verified</text>
+</svg>

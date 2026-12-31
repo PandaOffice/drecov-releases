@@ -1,0 +1,35 @@
+name: "💡 Feature or Format Request"
+description: "Suggest a UI improvement, workflow enhancement, or additional file signature format."
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Feature Area
+      options:
+        - File Format / Camera RAW Signature Support
+        - File Preview Experience
+        - Search, Filtering & Sorting
+        - macOS Experience
+        - Windows Experience
+        - Documentation / Localization
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Use Case / Problem to Solve
+      description: What recovery workflow or file format are you working with?
+      placeholder: "e.g. Previewing Sony FX3 10-bit XAVC-S .MP4 clips before recovery..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Improvement
+      description: How would you like Drecov to handle this scenario?
+    validations:
+      required: true
